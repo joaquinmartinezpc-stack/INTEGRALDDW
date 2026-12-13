@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo.png" width="110" alt="Logo NVIDIA">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"><i class="bi bi-house-fill"></i> Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html"><i class="bi bi-people-fill"></i> Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tienda.html"><i class="bi bi-shop"></i> Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html"><i class="bi bi-envelope-fill"></i> Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold" href="blog.html"><i class="bi bi-journal-text"></i> Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html"><i class="bi bi-megaphone-fill"></i> Noticias</a>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Buscar">
+                    <button class="btn btn-nvidia" type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-4 flex-grow-1">
+
+        <div class="text-center text-white mb-4">
+            <h1 class="fw-bold text-uppercase">Nuestro Blog Tecnológico</h1>
+            <p class="lead">Guías de rendimiento, arquitectura RTX y consejos de hardware</p>
+        </div>
+
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <div class="bg-white border rounded p-4 h-100">
+                    <h4 class="fw-bold mb-3"><i class="bi bi-people-fill texto-nvidia me-1"></i> Sobre Nuestro Equipo</h4>
+                    <p>Somos un grupo de entusiastas y técnicos especializados en hardware gráfico, dedicados a compartir análisis reales y asesoría personalizada para gamers y creadores en Perú.</p>
+                    <p>Probamos cada generación de tarjetas GeForce RTX bajo cargas reales de videojuegos en 1440p y 4K, renderizado 3D e inteligencia artificial local para ayudarte a elegir la configuración exacta según tu presupuesto.</p>
+                    <p class="mb-3">Además, publicamos recomendaciones prácticas sobre flujo de aire en gabinetes, fuentes de poder certificadas ATX 3.1 y optimización de drivers desde NVIDIA App.</p>
+                    <a href="nosotros.html" class="btn btn-nvidia btn-sm w-100"><i class="bi bi-info-circle me-1"></i> Conocer más de nosotros</a>
+                </div>
+            </div>
+
+            <div class="col-md-8 mb-3">
+                <h4 class="fw-bold text-white mb-3">Últimas Entradas</h4>
+
+                <div class="card mb-3">
+                    <div class="row g-0 align-items-center">
+                        <div class="col-md-5 p-3">
+                            <img src="img/dlss4.png" class="img-fluid rounded" alt="DLSS 4">
+                        </div>
+                        <div class="col-md-7">
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold">¿Cómo funciona DLSS 4 en la serie RTX 50?</h5>
+                                <p class="card-text">Descubre cómo la generación de múltiples fotogramas impulsada por inteligencia artificial multiplica los FPS sin perder nitidez.</p>
+                                <p class="card-text"><small class="text-muted"><i class="bi bi-calendar3"></i> Publicado el 10 de Diciembre, 2026</small></p>
+                                <a href="tienda.html" class="btn btn-sm btn-nvidia">Ver modelos compatibles</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="row g-0 align-items-center">
+                        <div class="col-md-5 p-3">
+                            <img src="img/atx.png" class="img-fluid rounded" alt="Fuente ATX 3.1">
+                        </div>
+                        <div class="col-md-7">
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold">Guía para elegir tu fuente de poder ATX 3.1</h5>
+                                <p class="card-text">Aprende a calcular los watts reales que necesita tu equipo antes de instalar una RTX 5090, 5080 o 5070.</p>
+                                <p class="card-text"><small class="text-muted"><i class="bi bi-calendar3"></i> Publicado el 05 de Diciembre, 2026</small></p>
+                                <a href="contacto.html" class="btn btn-sm btn-outline-dark">Consultar con un técnico</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="pie p-3 mt-auto text-center">
+        <p class="mb-0"><i class="bi bi-gpu-card texto-nvidia"></i> NVIDIA Store Peru</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

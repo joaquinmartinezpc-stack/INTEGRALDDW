@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotroos</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo.png" width="110" alt="Logo NVIDIA">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"><i class="bi bi-house-fill"></i> Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold" href="nosotros.html"><i class="bi bi-people-fill"></i> Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tienda.html"><i class="bi bi-shop"></i> Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html"><i class="bi bi-envelope-fill"></i> Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html"><i class="bi bi-journal-text"></i> Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html"><i class="bi bi-megaphone-fill"></i> Noticias</a>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Buscar">
+                    <button class="btn btn-nvidia" type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-4 flex-grow-1">
+
+        <div class="text-center text-white mb-4">
+            <h1 class="fw-bold text-uppercase">Sobre Nosotros</h1>
+            <p class="lead">Especialistas en hardware gráfico y soluciones NVIDIA en Perú</p>
+        </div>
+
+        <div class="row align-items-start">
+            <div class="col-md-4 mb-3">
+                <div id="menu-nosotros" class="list-group mb-3 shadow-sm">
+                    <a class="list-group-item list-group-item-action" href="#seccion-historia"><i class="bi bi-building me-2"></i> Nuestra Historia</a>
+                    <a class="list-group-item list-group-item-action" href="#seccion-pilares"><i class="bi bi-shield-check me-2"></i> Nuestros Pilares</a>
+                    <a class="list-group-item list-group-item-action" href="#seccion-app"><i class="bi bi-play-btn-fill me-2"></i> Nuestra App</a>
+                    <a class="list-group-item list-group-item-action" href="#seccion-industrias"><i class="bi bi-globe-americas me-2"></i> Sostenibilidad e Industrias</a>
+                </div>
+
+                <button class="btn btn-nvidia w-100 mb-2 fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseGarantia" aria-expanded="false" aria-controls="collapseGarantia">
+                    <i class="bi bi-chevron-down me-1"></i> Garantía Oficial NVIDIA
+                </button>
+                <div class="collapse" id="collapseGarantia">
+                    <div class="card card-body text-dark">
+                        Todas nuestras tarjetas gráficas cuentan con <strong>3 años de garantía oficial</strong>, empaque sellado de fábrica y soporte técnico directo en Lima.
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-8 mb-3">
+                <div data-bs-spy="scroll" data-bs-target="#menu-nosotros" data-bs-root-margin="0px 0px -35%" class="scrollspy-nosotros bg-white text-dark border rounded p-4 shadow-sm" tabindex="0">
+
+                    <section id="seccion-historia" class="pb-4">
+                        <div class="row align-items-center">
+                            <div class="col-md-6 mb-3 mb-md-0">
+                                <img src="img/historia.png" class="img-fluid rounded shadow-sm" alt="Tienda NVIDIA">
+                            </div>
+                            <div class="col-md-6">
+                                <h3 class="fw-bold">Nuestra Historia</h3>
+                                <p>Somos una tienda especializada en tarjetas gráficas NVIDIA. Brindamos asesoría técnica para elegir la GPU ideal según tu procesador, fuente de poder y presupuesto.</p>
+                                <a href="contacto.html" class="btn btn-nvidia btn-sm"><i class="bi bi-envelope-fill me-1"></i> Contáctanos</a>
+                            </div>
+                        </div>
+                    </section>
+
+                    <hr class="my-3">
+
+                    <section id="seccion-pilares" class="py-3">
+                        <h3 class="fw-bold mb-3">Nuestros Pilares</h3>
+                        <div class="row text-center mb-4">
+                            <div class="col-md-4 mb-2">
+                                <div class="border rounded p-3 h-100">
+                                    <i class="bi bi-check-circle-fill texto-nvidia fs-3"></i>
+                                    <h6 class="fw-bold mt-2">Productos Sellados</h6>
+                                    <p class="small mb-0">Stock original verificado con número de serie.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-2">
+                                <div class="border rounded p-3 h-100">
+                                    <i class="bi bi-cpu-fill text-primary fs-3"></i>
+                                    <h6 class="fw-bold mt-2">Asesoría Técnica</h6>
+                                    <p class="small mb-0">Compatibilidad garantizada con tu PC actual.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-2">
+                                <div class="border rounded p-3 h-100">
+                                    <i class="bi bi-lightning-charge-fill text-warning fs-3"></i>
+                                    <h6 class="fw-bold mt-2">Entrega Rápida</h6>
+                                    <p class="small mb-0">Envíos seguros a todo el Perú.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h4 class="fw-bold mb-3">Especialistas Técnicos</h4>
+                        <div class="row text-center">
+                            <div class="col-md-6 mb-2">
+                                <div class="border rounded p-3 h-100">
+                                    <img src="img/carlos.png" class="rounded-circle border p-2 mb-2 foto-equipo bg-white" alt="Especialista 1">
+                                    <h6 class="fw-bold mb-0">Carlos Mendoza</h6>
+                                    <small class="text-muted">Especialista en Arquitectura RTX</small>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-2">
+                                <div class="border rounded p-3 h-100">
+                                    <img src="img/valeria.png" class="rounded-circle border p-2 mb-2 foto-equipo bg-dark" alt="Especialista 2">
+                                    <h6 class="fw-bold mb-0">Valeria Quispe</h6>
+                                    <small class="text-muted">Asesora de Ensambles y Workstations</small>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <hr class="my-3">
+
+                    <section id="seccion-app" class="py-3">
+                        <h3 class="fw-bold mb-3">Nuestra App</h3>
+                        <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm">
+                            <iframe src="https://www.youtube.com/embed/4gOCg_j-sLM" title="NVIDIA App" allowfullscreen></iframe>
+                        </div>
+                    </section>
+
+                    <hr class="my-3">
+
+                    <section id="seccion-industrias" class="pt-3 pb-5 mb-5">
+                        <h3 class="fw-bold mb-3">¿Cómo mide NVIDIA el impacto ambiental de sus productos?</h3>
+                        <p class="mb-0">En NVIDIA, trabajamos para reducir el impacto ambiental de nuestros productos. La huella de carbono de nuestros productos (PCF) nos ayuda a comprender las emisiones de gases de efecto invernadero generadas a lo largo de su ciclo de vida, elaborada conforme a la norma ISO 14067:2018.</p>
+                    </section>
+
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="pie p-3 mt-auto text-center">
+        <p class="mb-0"><img src="img/logo.png" width="70" class="bg-white p-1 rounded me-2" alt="Logo NVIDIA"> NVIDIA Store Peru</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NVIDIA</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo.png" width="110" alt="Logo NVIDIA">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold" href="index.html"><i class="bi bi-house-fill"></i> Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html"><i class="bi bi-people-fill"></i> Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tienda.html"><i class="bi bi-shop"></i> Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html"><i class="bi bi-envelope-fill"></i> Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html"><i class="bi bi-journal-text"></i> Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html"><i class="bi bi-megaphone-fill"></i> Noticias</a>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Buscar">
+                    <button class="btn btn-nvidia" type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-4">
+
+        <div id="carrusel" class="carousel slide mb-4" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/banner1.png" class="d-block w-100 img-fluid rounded" alt="Banner 1">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/banner2.png" class="d-block w-100 img-fluid rounded" alt="Banner 2">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/banner3.png" class="d-block w-100 img-fluid rounded" alt="Banner 3">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carrusel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carrusel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        <div class="row mb-4">
+            <div class="col-md-8 mx-auto">
+                <div class="bg-white border rounded p-4 text-center">
+                    <h1 class="fw-bold text-uppercase">NVIDIA Store Perú</h1>
+                    <p class="lead">Tarjetas gráficas de alto rendimiento para gaming, inteligencia artificial y diseño</p>
+                    <a href="tienda.html" class="btn btn-nvidia me-2"><i class="bi bi-cart-fill"></i> Ver Tienda</a>
+                    <a href="nosotros.html" class="btn btn-outline-dark"><i class="bi bi-info-circle"></i> Nosotros</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="row align-items-center mb-5">
+            <div class="col-md-5 mb-3">
+                <h3 class="fw-bold text-uppercase text-white mb-3">Arquitectura Blackwell</h3>
+                <div class="bg-white border rounded p-4">
+                    <h5 class="fw-bold">Serie GeForce RTX 50</h5>
+                    <p>Contamos con los modelos RTX 5090, RTX 5080 y RTX 5070 con núcleos Tensor de quinta generación, Ray Tracing completo y DLSS 4.</p>
+                    <a href="tienda.html" class="btn btn-primary"><i class="bi bi-gpu-card"></i> Explorar modelos</a>
+                </div>
+            </div>
+
+            <div class="col-md-7 mb-3">
+                <div class="bg-white border rounded p-4 text-center">
+                    <img src="img/serie50.png" class="img-fluid" alt="Tarjeta Gráfica NVIDIA">
+                </div>
+            </div>
+        </div>
+        <h3 class="fw-bold text-uppercase text-white text-center mb-4">Modelos Destacados</h3>
+        <div class="row mb-4">
+            <div class="col-md-4 mb-3">
+                <div class="card h-100">
+                    <img src="img/rtx5090.png" class="card-img-top p-3 img-fluid" alt="GeForce RTX 5090">
+                    <div class="card-body text-center d-flex flex-column">
+                        <h5 class="card-title fw-bold">GeForce RTX 5090</h5>
+                        <p class="card-text">32 GB GDDR7. La GPU más rápida para gaming en 4K y creación profesional.</p>
+                        <a href="tienda.html" class="btn btn-nvidia w-100 mt-auto">Ver en tienda</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="card h-100">
+                    <img src="img/5080.png" class="card-img-top p-3 img-fluid" alt="GeForce RTX 5080">
+                    <div class="card-body text-center d-flex flex-column">
+                        <h5 class="card-title fw-bold">GeForce RTX 5080</h5>
+                        <p class="card-text">16 GB GDDR7. Equilibrio ideal de potencia con DLSS 4 y Ray Tracing avanzado.</p>
+                        <a href="tienda.html" class="btn btn-nvidia w-100 mt-auto">Ver en tienda</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="card h-100">
+                    <img src="img/5070.png" class="card-img-top p-3 img-fluid" alt="GeForce RTX 5070">
+                    <div class="card-body text-center d-flex flex-column">
+                        <h5 class="card-title fw-bold">GeForce RTX 5070</h5>
+                        <p class="card-text">12 GB GDDR7. Alto rendimiento en 1440p con bajo consumo energético.</p>
+                        <a href="tienda.html" class="btn btn-nvidia w-100 mt-auto">Ver en tienda</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="pie p-3 mt-4 text-center">
+        <p class="mb-0"><i class="bi bi-gpu-card texto-nvidia"></i> NVIDIA Store Peru</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

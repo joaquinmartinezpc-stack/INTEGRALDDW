@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo.png" width="110" alt="Logo NVIDIA">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"><i class="bi bi-house-fill"></i> Inicio</a> 
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html"><i class="bi bi-people-fill"></i> Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold" href="tienda.html"><i class="bi bi-shop"></i> Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html"><i class="bi bi-envelope-fill"></i> Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html"><i class="bi bi-journal-text"></i> Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html"><i class="bi bi-megaphone-fill"></i> Noticias</a>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Buscar">
+                    <button class="btn btn-nvidia" type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-4 flex-grow-1">
+        <div class="text-center text-white mb-4">
+            <h1 class="fw-bold text-uppercase">Nuestros Productos</h1>
+            <p class="lead">Explora nuestra selección oficial de tarjetas gráficas GeForce y tecnologías NVIDIA</p>
+        </div>
+
+        <ul class="nav nav-tabs mb-4" id="tiendaTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active fw-bold" id="rtx-tab" data-bs-toggle="tab" data-bs-target="#tab-rtx" type="button" role="tab" aria-controls="tab-rtx" aria-selected="true">
+                    <i class="bi bi-gpu-card"></i> Tarjetas Gráficas RTX
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link fw-bold" id="workstation-tab" data-bs-toggle="tab" data-bs-target="#tab-workstation" type="button" role="tab" aria-controls="tab-workstation" aria-selected="false">
+                    <i class="bi bi-cpu-fill"></i> Tecnologías RTX
+                </button>
+            </li>
+        </ul>
+
+        <div class="tab-content" id="tiendaTabsContent">
+            <div class="tab-pane fade show active" id="tab-rtx" role="tabpanel" aria-labelledby="rtx-tab">
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <div class="card h-100">
+                            <img src="img/rtx5090.png" class="card-img-top p-3 img-fluid img-tienda" alt="GeForce RTX 5090">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">GeForce RTX 5090</h5>
+                                <p class="card-text">Arquitectura Blackwell, 32 GB GDDR7, ideal para 4K Ultra y renderizado 3D</p>
+                                <div class="mt-auto d-flex justify-content-between align-items-center">
+                                    <span class="fw-bold fs-5 texto-nvidia">S/ 8,990.00</span>
+                                    <div>
+                                        <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Requiere fuente de poder de 1000W ATX 3.1">
+                                            <i class="bi bi-lightning-charge-fill"></i>
+                                        </button>
+                                        <button type="button" class="btn btn-sm btn-nvidia" data-bs-toggle="modal" data-bs-target="#modalFicha5090">
+                                            Ficha
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mb-3">
+                        <div class="card h-100">
+                            <img src="img/5080.png" class="card-img-top p-3 img-fluid img-tienda" alt="GeForce RTX 5080">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">GeForce RTX 5080</h5>
+                                <p class="card-text">16 GB GDDR7 con DLSS 4 Multi Frame Generation y Ray Tracing de cuarta generación.</p>
+                                <div class="mt-auto d-flex justify-content-between align-items-center">
+                                    <span class="fw-bold fs-5 texto-nvidia">S/ 5,490.00</span>
+                                    <div>
+                                        <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Requiere fuente de poder de 850W">
+                                            <i class="bi bi-lightning-charge-fill"></i>
+                                        </button>
+                                        <button type="button" class="btn btn-sm btn-nvidia" data-bs-toggle="modal" data-bs-target="#modalFicha5080">
+                                            Ficha
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mb-3">
+                        <div class="card h-100">
+                            <img src="img/5070.png" class="card-img-top p-3 img-fluid img-tienda" alt="GeForce RTX 5070">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">GeForce RTX 5070</h5>
+                                <p class="card-text">12 GB GDDR7. Excelente desempeño competitivo en 1440p con NVIDIA Reflex 2.</p>
+                                <div class="mt-auto d-flex justify-content-between align-items-center">
+                                    <span class="fw-bold fs-5 texto-nvidia">S/ 3,290.00</span>
+                                    <div>
+                                        <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Requiere fuente de poder de 650W">
+                                            <i class="bi bi-lightning-charge-fill"></i>
+                                        </button>
+                                        <button type="button" class="btn btn-sm btn-nvidia" data-bs-toggle="modal" data-bs-target="#modalFicha5070">
+                                            Ficha
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="tab-workstation" role="tabpanel" aria-labelledby="workstation-tab">
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <div class="card h-100">
+                            <img src="img/dlss4.png" class="card-img-top img-fluid img-tienda" alt="NVIDIA DLSS 4">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">NVIDIA DLSS 4</h5>
+                                <p class="card-text">Generación de múltiples fotogramas impulsada por inteligencia artificial para multiplicar los FPS sin perder calidad visual.</p>
+                                <div class="mt-auto d-flex justify-content-between align-items-center">
+                                    <span class="badge bg-dark">Incluido en RTX 50</span>
+                                    <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="popover" data-bs-placement="top" data-bs-title="Multi Frame Generation" data-bs-content="Genera hasta 3 fotogramas adicionales por cada cuadro renderizado tradicionalmente.">
+                                        Más info
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mb-3">
+                        <div class="card h-100">
+                            <img src="img/blackwell.png" class="card-img-top img-fluid img-tienda" alt="Arquitectura Blackwell">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Arquitectura Blackwell</h5>
+                                <p class="card-text">Equipada con núcleos Tensor de quinta generación, memoria GDDR7 ultrarrápida y Ray Tracing completo en tiempo real.</p>
+                                <div class="mt-auto d-flex justify-content-between align-items-center">
+                                    <span class="badge bg-dark">Nueva Generación</span>
+                                    <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="popover" data-bs-placement="top" data-bs-title="Rendimiento IA" data-bs-content="Hasta 3,400 AI TOPS en la RTX 5090 para videojuegos, renderizado 3D e IA local.">
+                                        Más info
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mb-3">
+                        <div class="card h-100">
+                            <img src="img/software.png" class="card-img-top img-fluid img-tienda" alt="NVIDIA Reflex 2 y Studio">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Reflex 2 y NVIDIA App</h5>
+                                <p class="card-text">Reduce al mínimo la latencia del sistema en juegos competitivos y gestiona drivers Game Ready o Studio desde un solo lugar.</p>
+                                <div class="mt-auto d-flex justify-content-between align-items-center">
+                                    <span class="badge bg-dark">Software Oficial</span>
+                                    <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="popover" data-bs-placement="top" data-bs-title="Ventaja Competitiva" data-bs-content="Optimiza la respuesta entre el clic del mouse y la acción en pantalla.">
+                                        Más info
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modalFicha5090" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title fw-bold">Ficha Técnica — GeForce RTX 5090</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="img/rtx5090.png" class="img-fluid mb-3" alt="RTX 5090">
+                        <ul class="list-group">
+                            <li class="list-group-item"><strong>Arquitectura:</strong> NVIDIA Blackwell</li>
+                            <li class="list-group-item"><strong>Memoria:</strong> 32 GB GDDR7 (512-bit)</li>
+                            <li class="list-group-item"><strong>Tecnologías:</strong> DLSS 4, Ray Tracing 4ta Gen, Reflex 2</li>
+                            <li class="list-group-item"><strong>Consumo recomendado:</strong> Fuente 1000W</li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <a href="contacto.html" class="btn btn-nvidia">Cotizar ahora</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modalFicha5080" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title fw-bold">Ficha Técnica — GeForce RTX 5080</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="img/5080.png" class="img-fluid mb-3" alt="RTX 5080">
+                        <ul class="list-group">
+                            <li class="list-group-item"><strong>Arquitectura:</strong> NVIDIA Blackwell</li>
+                            <li class="list-group-item"><strong>Memoria:</strong> 16 GB GDDR7 (256-bit)</li>
+                            <li class="list-group-item"><strong>Tecnologías:</strong> DLSS 4, NVIDIA Studio, Broadcast</li>
+                            <li class="list-group-item"><strong>Consumo recomendado:</strong> Fuente 850W</li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <a href="contacto.html" class="btn btn-nvidia">Cotizar ahora</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modalFicha5070" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title fw-bold">Ficha Técnica — GeForce RTX 5070</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="img/5070.png" class="img-fluid mb-3" alt="RTX 5070">
+                        <ul class="list-group">
+                            <li class="list-group-item"><strong>Arquitectura:</strong> NVIDIA Blackwell</li>
+                            <li class="list-group-item"><strong>Memoria:</strong> 12 GB GDDR7 (192-bit)</li>
+                            <li class="list-group-item"><strong>Tecnologías:</strong> DLSS 4, Reflex 2, G-SYNC</li>
+                            <li class="list-group-item"><strong>Consumo recomendado:</strong> Fuente 650W</li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <a href="contacto.html" class="btn btn-nvidia">Cotizar ahora</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="pie p-3 mt-4 text-center">
+        <p class="mb-0"><i class="bi bi-gpu-card texto-nvidia"></i> NVIDIA Store Peru</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+        const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl));
+
+        const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]');
+        const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstrap.Popover(popoverTriggerEl));
+    </script>
+</body>
+</html>

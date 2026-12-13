@@ -1,0 +1,48 @@
+body {
+    background-color: #000000;
+    color: #212529;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.texto-nvidia {
+    color: #76b900;
+}
+
+.btn-nvidia {
+    background-color: #76b900;
+    color: #ffffff;
+}
+
+.btn-nvidia:hover {
+    background-color: #5e9400;
+    color: #ffffff;
+}
+
+.list-group-item.active {
+    background-color: #76b900;
+    border-color: #76b900;
+    color: #ffffff;
+}
+
+.foto-equipo {
+    width: 120px;
+    height: 120px;
+}
+
+.img-tienda {
+    height: 210px;
+}
+
+.scrollspy-nosotros {
+    height: 460px;
+    overflow-y: auto;
+    position: relative;
+}
+
+.pie {
+    background-color: #212529;
+    color: #ffffff;
+    margin-top: auto;
+}
